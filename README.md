@@ -57,7 +57,7 @@ IdeaFast flips the script:
     </td>
     <td width="50%">
       <h4>📈 Opportunity Scoring</h4>
-      <p>Calculate an objective opportunity score for each pain point based on frequency, emotional intensity, and current workarounds.</p>
+      <p>Every problem gets a score from 0 to 100, based on how many people raise it and how much it hurts.</p>
     </td>
   </tr>
   <tr>
@@ -67,7 +67,7 @@ IdeaFast flips the script:
     </td>
     <td width="50%">
       <h4>📋 Customer Research Reports</h4>
-      <p>Get comprehensive, structured reports outlining the demographics, specific complaints, and context of user struggles.</p>
+      <p>Get structured reports showing who has each problem, what they say and the posts behind it.</p>
     </td>
   </tr>
   <tr>
@@ -87,7 +87,7 @@ IdeaFast flips the script:
 ## Product Tour & Screenshots
 
 ### Dashboard Overview
-Monitor targeted subreddits and track emerging user pain points in real-time.
+Pick the communities where your customers talk and see their recurring problems, each linked to the posts behind it.
 <p align="left">
   <img src="assets/dashboard.png" alt="IdeaFast Dashboard" width="90%" style="border-radius: 6px; border: 1px solid #e1e4e8;">
 </p>
@@ -170,13 +170,13 @@ No. IdeaFast does not spit out random, generic ideas. Startup ideas are generate
 Yes. You can target specific subreddits related to your product's domain to see if people are actually discussing the problems your product solves, how intensely they experience those problems, and what workarounds they currently use.
 
 ### Can I search multiple subreddits?
-Yes, IdeaFast allows you to scan and monitor multiple subreddits simultaneously to find overlapping pain points across different communities.
+Yes. One scan can read several communities at once, so you can spot the problems they share.
 
 ---
 
 ## Repository Links
 
-* 📅 **Roadmap**: See what features are coming next in our [ROADMAP.md](ROADMAP.md).
+* 📅 **Roadmap**: How we ship updates, in [ROADMAP.md](ROADMAP.md).
 * 🔄 **Changelog**: View our release and update history in [CHANGELOG.md](CHANGELOG.md).
 * 🤝 **Contributing Guidelines**: Learn how to report bugs or share feedback in [CONTRIBUTING.md](CONTRIBUTING.md).
 
