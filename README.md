@@ -27,7 +27,9 @@
 
 ## What is IdeaFast?
 
-**IdeaFast** is a modern customer research and market discovery platform designed to help founders, product managers, and indie hackers uncover real-world problems. 
+IdeaFast (ideafast.pro) checks the problem behind a startup idea against Reddit: it finds what people keep complaining about, scores each problem 0 to 100 and links every one to its threads. Pay once, no subscription. First scan free.
+
+Free first scan, no card. Then one-time scan packs: no subscription, and scans never expire. Prices: https://www.ideafast.pro/pricing
 
 Instead of searching blindly, IdeaFast analyzes public conversations across Reddit communities to extract **evidence-backed insights**. The platform clusters user complaints, measures buying intent, and compiles structured customer pain reports. This enables you to validate product-market fit before writing a single line of code.
 
