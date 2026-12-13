@@ -31,7 +31,7 @@ IdeaFast (ideafast.pro) checks the problem behind a startup idea against Reddit:
 
 Free first scan, no card. Then one-time scan packs: no subscription, and scans never expire. Prices: https://www.ideafast.pro/pricing
 
-Instead of searching blindly, IdeaFast analyzes public conversations across Reddit communities to extract **evidence-backed insights**. The platform clusters user complaints, measures buying intent, and compiles structured customer pain reports. This enables you to validate product-market fit before writing a single line of code.
+Instead of searching blindly, IdeaFast analyzes public conversations across Reddit communities to extract **evidence-backed insights**. The platform clusters user complaints and compiles structured customer pain reports.
 
 ---
 
@@ -44,8 +44,8 @@ Most founders start with a solution and go looking for a problem. They guess wha
 IdeaFast flips the script:
 
 1. **Start with the Pain**: Identify what frustrations users are actively complaining about.
-2. **Validate the Demand**: Measure the intensity of the struggle and the intent to purchase solutions.
-3. **Build the Solution**: Build a product that directly answers a pre-validated, high-opportunity pain point.
+2. **Validate the Demand**: Measure the intensity of the struggle.
+3. **Build the Solution**: Build a product that directly answers a high-opportunity pain point.
 
 ---
 
@@ -64,22 +64,18 @@ IdeaFast flips the script:
   </tr>
   <tr>
     <td width="50%">
-      <h4>🛒 Buying Intent Detection</h4>
-      <p>Separate casual venting from commercial intent. Identify users explicitly asking to pay for solutions or looking for alternatives.</p>
-    </td>
-    <td width="50%">
       <h4>📋 Customer Research Reports</h4>
       <p>Get structured reports showing who has each problem, what they say and the posts behind it.</p>
     </td>
-  </tr>
-  <tr>
     <td width="50%">
       <h4>💬 Evidence-Backed Insights</h4>
       <p>Every finding is linked directly to the original Reddit discussions, allowing you to read the exact words and context of your future customers.</p>
     </td>
-    <td width="50%">
+  </tr>
+  <tr>
+    <td colspan="2">
       <h4>💡 Guided Startup Ideas</h4>
-      <p>Receive structured startup concepts derived directly as a consequence of validated customer pain, complete with Jobs-to-be-Done frameworks.</p>
+      <p>Receive structured startup concepts derived directly as a consequence of customer pain, complete with Jobs-to-be-Done frameworks.</p>
     </td>
   </tr>
 </table>
@@ -100,7 +96,7 @@ Dive into categorized complaints, emotional frequency analysis, and opportunity 
   <img src="assets/pain-report.png" alt="IdeaFast Pain Report" width="90%" style="border-radius: 6px; border: 1px solid #e1e4e8;">
 </p>
 
-### Validated Startup Ideas
+### Startup Ideas
 Explore evidence-backed startup ideas designed around the Jobs-to-be-Done methodology.
 <p align="left">
   <img src="assets/startup-ideas.png" alt="IdeaFast Startup Ideas" width="90%" style="border-radius: 6px; border: 1px solid #e1e4e8;">
@@ -116,8 +112,6 @@ Choose Subreddits
 Scan Discussions
        ↓
 Cluster Recurring Customer Pain
-       ↓
-Measure Buying Intent
        ↓
 Validate with Reddit Discussions
        ↓
@@ -154,9 +148,8 @@ Reddit is the world's largest repository of unfiltered human experience. Unlike 
 ## Ideal Users
 
 * **SaaS Founders**: Avoid building products that fail to find market traction.
-* **Indie Hackers & Solo Founders**: Maximize limited time and resources by building only what is pre-validated.
+* **Indie Hackers & Solo Founders**: Maximize limited time and resources by testing one idea, or choosing what to build in a niche, before you build.
 * **Product Managers & Teams**: Conduct continuous discovery and gather quantitative evidence to back roadmap decisions.
-* **Market Researchers**: Track sentiment trends and find underserved gaps in competitive markets.
 
 ---
 
